@@ -43,3 +43,18 @@ A pontuação consolidada deve refletir a hierarquia de desempenho do jogo:
 - **Visibilidade no Ranking:** a pontuação numérica consolidada ficaria exibida em uma coluna dedicada na tabela de classificação, ao lado das métricas detalhadas.
 - **Visibilidade no Histórico do Jogador:** cada registro de partida no histórico passaria a mostrar também essa pontuação única.
 - **Comparação rápida:** facilita a leitura imediata do desempenho geral entre diferentes partidas e jogadores, tornando a progressão e a competitividade mais claras à primeira vista.
+
+---
+
+## 4. Favicon na Guia do Navegador
+
+### Proposta
+Adicionar um ícone personalizado (**favicon**) para ser exibido na guia (aba) do navegador, nos favoritos e na tela inicial de dispositivos móveis ao acessar o **Path Match**.
+
+### O que precisa ser feito
+- Criar ou escolher um ícone representando o tema do jogo (ex.: um grafo estilizado ou cartas conectadas), em formato `.svg` e/ou `.ico`/`.png`.
+- Referenciar o ícone no `<head>` do [`index.html`](../index.html) com `<link rel="icon" ...>` e garantir que o servidor Express em [`server.js`](../server.js) sirva o arquivo estático corretamente.
+
+### Benefícios
+- **Identidade visual:** reforça a marca do **Path Match** no navegador, facilitando identificar a aba aberta entre várias outras.
+- **Acabamento profissional:** elimina o ícone genérico padrão do navegador e evita requisições `404` automáticas para `/favicon.ico`.
