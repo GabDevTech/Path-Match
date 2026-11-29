@@ -545,7 +545,7 @@ app.use((err, _req, res, _next) => {
 initDatabase()
   .then(() => {
     app.listen(PORT, () => {
-      console.log(`Memória em Grafo rodando na porta ${PORT}`);
+      console.log(`Path Match rodando na porta ${PORT}`);
     });
   })
   .catch((err) => {
