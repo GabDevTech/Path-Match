@@ -58,3 +58,20 @@ Adicionar um ícone personalizado (**favicon**) para ser exibido na guia (aba) d
 ### Benefícios
 - **Identidade visual:** reforça a marca do **Path Match** no navegador, facilitando identificar a aba aberta entre várias outras.
 - **Acabamento profissional:** elimina o ícone genérico padrão do navegador e evita requisições `404` automáticas para `/favicon.ico`.
+
+---
+
+## 5. Balanceamento de Dificuldade e Melhoria no Sistema de Energia
+
+### Proposta
+Ajustar a curva de progressão entre as dificuldades (**Fácil**, **Médio** e **Difícil**) e aprimorar o **sistema de energia** para tornar as partidas infinitas mais equilibradas, justas e estratégicas ao longo de vários grafos consecutivos.
+
+### O que pode ser aprimorado
+- **Calibração por dificuldade:** revisar a energia inicial, o bônus recebido ao completar um grafo e a distribuição dos pesos das arestas conforme o número de cartas (8, 12 ou 16 cartas) e o modo de custo escolhido.
+- **Gestão e teto de energia:** avaliar a definição de um limite máximo de energia acumulável (ou bônus decrescente/escalonado em grafos avançados) para evitar acúmulo excessivo em sequências longas e manter o desafio constante.
+- **Recompensas e penalidades mais claras:** ajustar o impacto de erros em caminhos longos e estudar possíveis incentivos por eficiência (ex.: bônus extra ao concluir um grafo com poucos erros ou dentro de um tempo menor).
+- **Feedback visual na barra de energia:** melhorar a sinalização quando o jogador ganha bônus, sofre perda de energia ou entra em estado de energia crítica.
+
+### Benefícios
+- **Equilíbrio entre modos:** garante que **Fácil**, **Médio** e **Difícil** ofereçam níveis de desafio proporcionais e bem diferenciados.
+- **Progressão sustentável no modo infinito:** mantém a tensão estratégica do gerenciamento de energia mesmo após vários grafos completados.
